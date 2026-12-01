@@ -33,7 +33,8 @@
         "webpack-dev-middleware": "^7.4.6"
       }
     },
-    "serialize-javascript": "^7.1.3"
+    "serialize-javascript": "^7.1.3",
+    "@svgr/webpack": "6.5.1"
   },
   "browserslist": {
     "production": [
