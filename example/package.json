@@ -34,6 +34,7 @@
       }
     },
     "serialize-javascript": "^7.1.3",
+    "@svgr/webpack": "6.5.1",
     "postcss": "^8.5.23",
     "resolve-url-loader": "^5.0.0"
   },
