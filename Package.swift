@@ -4,7 +4,7 @@ import PackageDescription
 
 let package = Package(
     name: "react-native-key-command",
-    platforms: [.iOS("15.1")],
+    platforms: [.iOS(.v15)],
     products: [
         .library(name: "react-native-key-command", targets: ["react-native-key-command"]),
     ],
