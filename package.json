@@ -13,6 +13,8 @@
     "ios",
     "cpp",
     "react-native-key-command.podspec",
+    "Package.swift",
+    "react-native-spm-prefix.h",
     "!android/build",
     "!ios/build",
     "!**/__tests__",
@@ -130,5 +132,8 @@
   "dependencies": {
     "underscore": "^1.13.8",
     "eventemitter3": "^5.0.1"
+  },
+  "swiftpmConfig": {
+    "name": "react-native-key-command"
   }
 }
